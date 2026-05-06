@@ -1,0 +1,11 @@
+import { PropsWithChildren } from 'react';
+import { NavigationContainer } from '@react-navigation/native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+
+export function AppProvider({ children }: PropsWithChildren) {
+  return (
+    <SafeAreaProvider>
+      <NavigationContainer>{children}</NavigationContainer>
+    </SafeAreaProvider>
+  );
+}
